@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title class="fancy-title">Fancify Shamcify</title>
+		<link id="style-sheet" rel="stylesheet" href="styles.css" disabled>
+		<script src="fancifymytext.js"> </script>
+		
+	</head>
+
+	<body>
+		<h1 class="fancy-text">Fancify my Text</h1>
+		<script src="uicontrols.js"></script>
+		
+		<div class="top-buttons">
+			<button class="top-button" onclick="alertme()">Alert Me</button>
+			<button class="top-button" onclick="bigger()">Bigger</button>
+		</div>
+		
+		<textarea class="text-area" id="text_area" autocomplete="off">This is a bunch of text in a textarea.</textarea>
+
+		<br>
+		<div class="style-buttons">
+			<!-- Browser caching was selecting the wrong button by default -->
+			<input autocomplete="off" class="radio-button" type="radio" id="fancy" name="style" value="fancy" onchange="toggleStyle(this)">
+			<label class="radio-label" for="fancy">FancyShmancy</label>
+
+			<input autocomplete="off" class="radio-button" type="radio" id="boring" name="style" value="boring" onchange="toggleStyle(this)" checked>
+			<label class="radio-label" for="boring">BoringBetty</label>
+		</div>
+		<div class="text-buttons">
+			<input autocomplete="off" class="radio-button" type="radio" id="bold" name="rbutton" value="bold" onchange="handleBold()">
+			<label class="radio-label" for="bold">Bold Alert</label>
+
+			<input autocomplete="off" class="radio-button" type="radio" id="moo" name="rbutton" value="moo" onchange="toggleMoo()">
+			<label class="radio-label" for="moo">Moo</label>
+		</div>
+	</body>
+</html>
