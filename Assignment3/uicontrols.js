@@ -17,9 +17,13 @@ function handleBold(){
     alert("Bold!");
     const element = document.getElementById("text_area");
     element.style.fontWeight = "bold";
+    element.style.color = "#0000ff";
+    element.style.textDecoration = "underline";
 }
 
 function toggleMoo(){
     const element = document.getElementById("text_area");
-    element.value = element.value.toUpperCase().replace(/([.!?])/g, "-moo$1");
+    var s = element.value.toUpperCase();
+    var parts = s.split(".");
+    element.value = parts.join("-Moo.");
 }
