@@ -1,3 +1,3 @@
 function switchSite(element){
-    document.getElementById("iframe").src = "element";
+    document.getElementById('iframe').src = element;
 }
